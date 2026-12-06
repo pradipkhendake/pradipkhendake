@@ -9,7 +9,7 @@ Email Me 👉 ✉️ **pradipkhendake9696@gmail.com** For Collaboration/Project 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pradeep_khendake_17) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/pradip-khendake](https://www.linkedin.com/in/pradip-khendake-devops/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pradip-khendake-devops/) 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pradipkhendake9696@gmail.com) 
 
 
