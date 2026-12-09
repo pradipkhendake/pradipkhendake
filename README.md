@@ -97,7 +97,7 @@
 
 <br/>
 
-<img src="./github-metrics.svg" alt="GitHub Metrics" />
+<img src="./github-metrics.svg" alt="" />
 
 </div>
 
@@ -109,8 +109,3 @@
 
 ---
 
-### 🎯 My Goal
-
-**Learn continuously. Automate intelligently. Build reliable cloud infrastructure.**
-
-🌱 Documenting my journey toward becoming a Cloud & DevOps Engineer, one project at a time.
